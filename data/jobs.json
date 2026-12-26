@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "updated_on": "2026-12-26",
-  "last_full_sweep": null,
+  "last_full_sweep": "2026-12-26",
   "schedule_label": "Weekly refresh: Saturdays at 9:00 a.m. Eastern",
-  "coverage_note": "The earlier test attempted all 16 schools: 6 inventories checked and 10 access-limited. No fully verified new match was established. Historical possibilities are retained; source-access limits do not mean that suitable jobs are absent.",
+  "coverage_note": "All 16 schools were attempted on December 26, including UMass Dartmouth, Bristol Community College and Bridgewater State. Seven official vacancy inventories were enumerated; nine inventories remained access-limited, with partial official feeds available for three of those. Some individual job details, including at UMass Dartmouth, also remained inaccessible. No new fully verified match was established. Six historical examples are retained; limited access does not mean suitable jobs are absent.",
   "jobs": [
     {
       "id": "rwu-intercultural-38036710",
