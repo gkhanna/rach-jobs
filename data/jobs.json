@@ -3,7 +3,7 @@
   "updated_on": "2026-12-26",
   "last_full_sweep": "2026-12-26",
   "schedule_label": "Weekly refresh: Saturdays at 9:00 a.m. Eastern",
-  "coverage_note": "All 16 schools were attempted on December 26, including UMass Dartmouth, Bristol Community College and Bridgewater State. Seven official vacancy inventories were enumerated; nine inventories remained access-limited, with partial official feeds available for three of those. Some individual job details, including at UMass Dartmouth, also remained inaccessible. No new fully verified match was established. Six historical examples are retained; limited access does not mean suitable jobs are absent.",
+  "coverage_note": "The December 26 review attempted all 16 schools. Seven main vacancy inventories were enumerated. Follow-up checks recovered official RSS feeds for six more schools: CCRI, Providence College, Stonehill, Roger Williams, Bristol Community College and Salve Regina. Full descriptions were available in the first three feeds; the other three contain summaries. Brown, RISD and New England Tech still have inventory-access limits and are checked through secondary searches. Feed coverage is not full qualification or application verification. No new fully verified match was established; six historical possibilities are retained. Limited access does not mean suitable jobs are absent.",
   "jobs": [
     {
       "id": "rwu-intercultural-38036710",
