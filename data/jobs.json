@@ -2,8 +2,8 @@
   "schema_version": 1,
   "updated_on": "2026-12-26",
   "last_full_sweep": null,
-  "schedule_label": "Weekly refresh: Mondays at 9:00 a.m. Eastern",
-  "coverage_note": "Initial review of the earlier shortlist and the three added Massachusetts schools found no confirmed open match. Past possibilities are retained below. Bristol’s portal blocked access; the first complete 16-school sweep is scheduled for December 28.",
+  "schedule_label": "Weekly refresh: Saturdays at 9:00 a.m. Eastern",
+  "coverage_note": "The earlier test attempted all 16 schools: 6 inventories checked and 10 access-limited. No fully verified new match was established. Historical possibilities are retained; source-access limits do not mean that suitable jobs are absent.",
   "jobs": [
     {
       "id": "rwu-intercultural-38036710",

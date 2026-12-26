@@ -12,7 +12,7 @@ A small, public, salary-free guide to full-time, non-classroom higher-education 
 - `styles.css` / `app.js`: mobile layout and optional progressive search/filtering. The content remains readable without JavaScript.
 - GitHub Pages publishes `main` from the repository root. No external JavaScript, analytics, API keys, or backend.
 
-Run `python3 build.py` before committing data changes. The weekly research is performed by a separate scheduled OpenClaw agent, not by a GitHub Actions scraper. GitHub Pages only hosts the generated page. Scheduling, private notes, and credentials are deliberately outside this public repository.
+Run `python3 build.py` before committing data changes. The weekly research is performed by a separate scheduled OpenClaw agent, not by a GitHub Actions scraper. GitHub Pages only hosts the generated page. Weekly refreshes run Saturdays at 9:00 a.m. Eastern. Publication uses GitHub’s REST API to create one commit and a non-forced branch update; it does not require Git network transport. Scheduling, private notes, and credentials are deliberately outside this public repository.
 
 ## Editorial rules
 
