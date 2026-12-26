@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "updated_on": "2026-12-26",
+  "last_full_sweep": null,
+  "schedule_label": "Weekly refresh: Mondays at 9:00 a.m. Eastern",
+  "coverage_note": "Initial review of the earlier shortlist and the three added Massachusetts schools found no confirmed open match. Past possibilities are retained below. Bristol’s portal blocked access; the first complete 16-school sweep is scheduled for December 28.",
+  "jobs": [
+    {
+      "id": "rwu-intercultural-38036710",
+      "school": "rwu",
+      "title": "Assistant Director, Intercultural Student Success & Engagement",
+      "location": "Bristol",
+      "category": "Cultural-center support",
+      "employment": "Historical full-time posting",
+      "minimums": "Bachelor’s plus 2–3 years in coaching, mentoring, student support, education or program development; communication and Microsoft Office experience.",
+      "why": "The posting explicitly accepts education experience and welcomes career changers. Coaching and mentoring are central duties.",
+      "caveat": "A promising education/experience profile, not an assurance that every skill is met. The work includes events and workshops, not an identified course assignment.",
+      "status_note": "The Chronicle advertisement has expired. The employer portal blocked verification, so the employer’s hiring status remains unknown.",
+      "status": "archive",
+      "fit": "review",
+      "deadline": {
+        "kind": "past",
+        "text": "No current application deadline is confirmed."
+      },
+      "checked_on": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://jobs.chronicle.com/job/38036710/assistant-director-intercultural-student-success-and-engagement",
+          "label": "Expired Chronicle advertisement",
+          "kind": "job-board"
+        }
+      ]
+    },
+    {
+      "id": "rwu-queer-trans-38036709",
+      "school": "rwu",
+      "title": "Assistant Director, Queer & Trans Student Success & Engagement",
+      "location": "Bristol",
+      "category": "Identity-center support",
+      "employment": "Historical full-time posting",
+      "minimums": "Bachelor’s plus 2–3 years in education or related support; also requires relevant program, event, workshop or training development/facilitation, communication and Microsoft Office skills.",
+      "why": "Student coaching and inclusive campus programming overlap with education and community-based support.",
+      "caveat": "Only pursue a similar posting if relevant inclusive-practice, student-support or social-justice programming experience can be documented. Interest in the mission is not a substitute for this requirement.",
+      "status_note": "The Chronicle advertisement has expired. The employer’s current hiring status could not be confirmed.",
+      "status": "archive",
+      "fit": "review",
+      "deadline": {
+        "kind": "past",
+        "text": "No current application deadline is confirmed."
+      },
+      "checked_on": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://jobs.chronicle.com/job/38036709/assistant-director-queer-and-trans-student-success-and-engagement",
+          "label": "Expired Chronicle advertisement",
+          "kind": "job-board"
+        }
+      ]
+    },
+    {
+      "id": "ccri-success-coach-709806",
+      "school": "ccri",
+      "title": "Student Success Coach",
+      "location": "Campus varies by posting",
+      "category": "Coaching & retention",
+      "employment": "Past role to watch",
+      "minimums": "The earlier shortlist recorded a bachelor’s and customer-service experience. The expired page no longer displays minimums; verify a new posting in full.",
+      "why": "A useful role family for individual student support, outreach, navigation and persistence.",
+      "caveat": "This is a historical possibility, not a verified current match. Confirm full-time status and all minimums on any replacement posting.",
+      "status_note": "The employer explicitly says this position is no longer active.",
+      "status": "archive",
+      "fit": "pathway",
+      "deadline": {
+        "kind": "past",
+        "text": "No current application deadline is confirmed."
+      },
+      "checked_on": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://jobs.ccri.edu/jobs/709806-student-success-coach",
+          "label": "Inactive employer posting",
+          "kind": "employer"
+        }
+      ]
+    },
+    {
+      "id": "ric-advisor-179463174",
+      "school": "ric",
+      "title": "Academic Advisor — first- and second-year students",
+      "location": "Providence",
+      "category": "Academic advising",
+      "employment": "Past role to watch",
+      "minimums": "The earlier shortlist recorded a bachelor’s plus student-facing experience, with a master’s preferred. Those exact minimums could not be reverified.",
+      "why": "First-year transition and individualized support may build on education experience when the posting accepts it.",
+      "caveat": "Do not assume school teaching satisfies a new posting’s college-advising requirement. Evaluate the actual minimums when the role reappears.",
+      "status_note": "Historical example; the old ad is not readable and the current employer advisor search returned no results.",
+      "status": "archive",
+      "fit": "pathway",
+      "deadline": {
+        "kind": "past",
+        "text": "No current application deadline is confirmed."
+      },
+      "checked_on": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://www.higheredjobs.com/admin/details.cfm?JobCode=179463174",
+          "label": "Historical HigherEdJobs link",
+          "kind": "job-board"
+        }
+      ]
+    },
+    {
+      "id": "uri-talent-development-17101",
+      "school": "uri",
+      "title": "Coordinator, Talent Development",
+      "location": "Kingston",
+      "category": "Opportunity programs",
+      "employment": "Past role to watch",
+      "minimums": "Earlier summary: bachelor’s plus three years of program coordination, recruiting or advising, including school/community experience. Original minimums are no longer viewable.",
+      "why": "An office to watch for access, belonging, mentoring and support for students from underrepresented backgrounds.",
+      "caveat": "Three years of teaching does not automatically establish three years of advising or program coordination. Recheck the precise experience requirement.",
+      "status_note": "The employer says the original posting is not available.",
+      "status": "archive",
+      "fit": "pathway",
+      "deadline": {
+        "kind": "past",
+        "text": "No current application deadline is confirmed."
+      },
+      "checked_on": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://jobs.uri.edu/postings/17101",
+          "label": "Unavailable employer posting",
+          "kind": "employer"
+        }
+      ]
+    },
+    {
+      "id": "bridgewater-navigator-31262",
+      "school": "bridgewater",
+      "title": "Student Navigator — BSU Success Program",
+      "location": "Bridgewater",
+      "category": "Student success & navigation",
+      "employment": "Historical full-time, grant-funded role",
+      "minimums": "The former posting is unavailable; minimum qualifications must be checked on a new advertisement.",
+      "why": "Holistic support and personalized student-success plans make this a relevant role family to monitor.",
+      "caveat": "The old appointment’s June 2027 funding date was not an application deadline. No claim of current eligibility or current recruitment is made.",
+      "status_note": "The employer says the original posting is not available.",
+      "status": "archive",
+      "fit": "pathway",
+      "deadline": {
+        "kind": "past",
+        "text": "No current application deadline is confirmed."
+      },
+      "checked_on": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "sources": [
+        {
+          "url": "https://jobs.bridgew.edu/postings/31262",
+          "label": "Unavailable employer posting",
+          "kind": "employer"
+        }
+      ]
+    }
+  ]
+}

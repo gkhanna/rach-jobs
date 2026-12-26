@@ -1,0 +1,131 @@
+[
+  {
+    "id": "brown",
+    "name": "Brown University",
+    "state": "RI",
+    "location": "Providence",
+    "url": "https://brown.wd5.myworkdayjobs.com/staff-careers-brown",
+    "watch": "College access, student support, cultural and identity centers"
+  },
+  {
+    "id": "ric",
+    "name": "Rhode Island College",
+    "state": "RI",
+    "location": "Providence",
+    "url": "https://employment.ric.edu/",
+    "watch": "Academic advising, Learning for Life, TRIO, Unity Center"
+  },
+  {
+    "id": "pc",
+    "name": "Providence College",
+    "state": "RI",
+    "location": "Providence",
+    "url": "https://www.schooljobs.com/careers/providencecollege",
+    "watch": "Student success, educational equity, Center at Moore Hall"
+  },
+  {
+    "id": "uri",
+    "name": "University of Rhode Island",
+    "state": "RI",
+    "location": "Kingston / Providence",
+    "url": "https://jobs.uri.edu/",
+    "watch": "Talent Development, advising, cultural and identity centers"
+  },
+  {
+    "id": "ccri",
+    "name": "Community College of Rhode Island",
+    "state": "RI",
+    "location": "Providence / Lincoln / Warwick / Newport",
+    "url": "https://jobs.ccri.edu/jobs",
+    "watch": "Success coaching, advising, TRIO and college access"
+  },
+  {
+    "id": "jwu",
+    "name": "Johnson & Wales University",
+    "state": "RI",
+    "location": "Providence campus only",
+    "url": "https://jobs.jwu.edu/",
+    "watch": "Academic advising, student support, success coaching"
+  },
+  {
+    "id": "bryant",
+    "name": "Bryant University",
+    "state": "RI",
+    "location": "Smithfield",
+    "url": "https://employment.bryant.edu/",
+    "watch": "Advising, academic coaching, intercultural student support"
+  },
+  {
+    "id": "rwu",
+    "name": "Roger Williams University",
+    "state": "RI",
+    "location": "Bristol / Providence",
+    "url": "https://rwu.interviewexchange.com/",
+    "watch": "Intercultural Center, Queer & Trans resource center, student support"
+  },
+  {
+    "id": "risd",
+    "name": "Rhode Island School of Design",
+    "state": "RI",
+    "location": "Providence",
+    "url": "https://risd.wd5.myworkdayjobs.com/RISD",
+    "watch": "Non-clinical student support, career advising, belonging"
+  },
+  {
+    "id": "neit",
+    "name": "New England Institute of Technology",
+    "state": "RI",
+    "location": "East Greenwich / Warwick",
+    "url": "https://www.higheredjobs.com/institution/search.cfm?University=New%20England%20Institute%20of%20Technology",
+    "watch": "Student advising and support. Discovery board; verify each opportunity with the employer.",
+    "link_label": "College listings on HigherEdJobs"
+  },
+  {
+    "id": "salve",
+    "name": "Salve Regina University",
+    "state": "RI",
+    "location": "Newport · check commute",
+    "url": "https://salve.interviewexchange.com/",
+    "watch": "Academic success, advising, non-clinical student services"
+  },
+  {
+    "id": "umassd",
+    "name": "UMass Dartmouth",
+    "state": "MA",
+    "location": "Dartmouth · check commute",
+    "url": "https://careers.umassd.edu/",
+    "watch": "College Now, TRIO / Upward Bound, advising, Frederick Douglass Unity House"
+  },
+  {
+    "id": "bristol",
+    "name": "Bristol Community College (BCC)",
+    "state": "MA",
+    "location": "Fall River / Attleboro; check each campus",
+    "url": "https://bristolcc.interviewexchange.com/static/clients/460BCM1/index.jsp",
+    "watch": "Advising & Success, TRIO, college access, student-program coordination"
+  },
+  {
+    "id": "bridgewater",
+    "name": "Bridgewater State University",
+    "state": "MA",
+    "location": "Bridgewater · check commute",
+    "url": "https://jobs.bridgew.edu/",
+    "watch": "Student navigation, success and equity, advising, inclusion centers"
+  },
+  {
+    "id": "wheaton",
+    "name": "Wheaton College",
+    "state": "MA",
+    "location": "Norton, Massachusetts",
+    "url": "https://jobs.wheatoncollege.edu/",
+    "watch": "Advising, career coaching, Marshall Center; exclude required teaching"
+  },
+  {
+    "id": "stonehill",
+    "name": "Stonehill College",
+    "state": "MA",
+    "location": "Easton",
+    "url": "https://www.schooljobs.com/careers/stonehill",
+    "watch": "Entry-level advising, student success, intercultural programs"
+  }
+]
