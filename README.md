@@ -1,25 +1,33 @@
 # Rach Jobs
 
-A small, public, salary-free guide to full-time, non-classroom higher-education student-support work around Providence.
+A focused guide to full-time, non-classroom higher-education student-support work near Providence.
 
-**Site:** https://gkhanna.github.io/rach-jobs/
+**Website:** https://gkhanna.github.io/rach-jobs/
 
-## How it works
+The starting list was rebuilt on December 26, 2026, using official employer inventories, public job feeds and source-checked possibilities. It is not a list of guaranteed vacancies or an eligibility guarantee.
 
-- `data/jobs.json`: curated listings, exact posting links, minimum requirements, deadlines, evidence and check dates.
-- `data/schools.json`: the 16 institutions included in the weekly search.
-- `build.py`: validates the data and generates the static, accessible `index.html`.
-- `styles.css` / `app.js`: mobile layout and optional progressive search/filtering. The content remains readable without JavaScript.
-- GitHub Pages publishes `main` from the repository root. No external JavaScript, analytics, API keys, or backend.
+## What is on the page
 
-Run `python3 build.py` before committing data changes. The weekly research is performed by a separate scheduled OpenClaw agent, not by a GitHub Actions scraper. GitHub Pages only hosts the generated page. Weekly refreshes run Saturdays at 9:00 a.m. Eastern. Publication uses GitHub’s REST API to create one commit and a non-forced branch update; it does not require Git network transport. Scheduling, private notes, and credentials are deliberately outside this public repository.
+- **Open · checked:** employer status, full-time work, duties and mandatory qualifications reviewed.
+- **Lead · needs confirmation:** a plausible role with an explicit unresolved question. Not a confirmed match.
+- **Past example:** a source-backed historical role to watch, not an active vacancy.
+- All **16 institutions**, including UMass Dartmouth, Bristol Community College and Bridgewater State University, with source-coverage notes and careers links.
 
-## Editorial rules
+No pay figures, personal contacts or sensitive identity information are published. Approximately 30 geographic miles does not mean a 30-mile drive. Check each campus and the employer's exact application wording.
 
-Only call a listing open after checking the employer's active posting/application path. A blocked source means **unconfirmed**, not closed. Separate a hard deadline from a priority-review date. A missing deadline is not proof of open-until-filled. Preserve older examples as archived possibilities. Do not relabel an old listing as newly posted after rediscovering it.
+## Weekly maintenance
 
-A confirmed match requires an explicit review of mandatory qualifications, full-time status, campus location, and non-classroom duties. K–12 teaching does not automatically satisfy a mandatory higher-education advising requirement. Do not infer a counseling license, staff supervision, a required language, or technical advising systems knowledge. Broadly transferable roles may be labelled **needs review**, not guaranteed matches. Do not publish personal contact details, protected identity information, resumes, private notes, or pay figures.
+The existing OpenClaw automation runs **Saturdays at 9 a.m. America/New_York**. It checks official pages and feeds first, uses job boards for additional discovery, and distinguishes a hard deadline from a priority-review date. A blocked page does not prove closure; presence in a feed does not by itself verify every requirement or a working application path.
 
-All 16 schools are searched weekly, including **UMass Dartmouth**, **Bristol Community College** (BCC, not Berkshire), and **Bridgewater State University**. The approximately 30-mile geographic area is not a promise of a 30-mile drive; check the actual campus and commute.
+GitHub Pages hosts the output; the search is not a GitHub Actions scraper. Publication uses a reviewed, non-forced GitHub REST API commit. Scheduling, evidence, credentials and private research stay outside this repository.
 
-The page requests search engines not to index it, but it is public—not access-controlled. Job content is summarized from linked sources and must be rechecked before applying.
+## Files
+
+- `data/jobs.json` — curated roles, requirements, source links, dates and status.
+- `data/schools.json` — the 16-school watchlist and current source coverage.
+- `build.py` — validates data and generates `index.html`.
+- `app.js` / `styles.css` — optional filters and responsive layout.
+
+Run `python3 build.py`, `node --check app.js` and `git diff --check` before publication. Keep qualification/status validation intact. Preserve stable IDs and first-seen dates when updating a role; do not present rediscovery as a newly posted job.
+
+The page is public and requests no indexing; it has no tracking, third-party JavaScript or application forms. Search-engine directives are not access control.

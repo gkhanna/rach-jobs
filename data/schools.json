@@ -5,7 +5,9 @@
     "state": "RI",
     "location": "Providence",
     "url": "https://brown.wd5.myworkdayjobs.com/staff-careers-brown",
-    "watch": "College access, student support, cultural and identity centers"
+    "watch": "College access, student support, cultural and identity centers",
+    "coverage": "Official-domain and job-board searches; Workday inventory remains incomplete.",
+    "checked_on": "2026-12-26"
   },
   {
     "id": "ric",
@@ -13,7 +15,9 @@
     "state": "RI",
     "location": "Providence",
     "url": "https://employment.ric.edu/",
-    "watch": "Academic advising, Learning for Life, TRIO, Unity Center"
+    "watch": "Academic advising, Learning for Life, TRIO, Unity Center",
+    "coverage": "30 staff listings reviewed; historical advising roles retained on the watchlist.",
+    "checked_on": "2026-12-26"
   },
   {
     "id": "pc",
@@ -21,7 +25,9 @@
     "state": "RI",
     "location": "Providence",
     "url": "https://www.schooljobs.com/careers/providencecollege",
-    "watch": "Student success, educational equity, Center at Moore Hall"
+    "watch": "Student success, educational equity, Center at Moore Hall",
+    "coverage": "39 entries in the complete returned official feed; full requirements available.",
+    "checked_on": "2026-12-26"
   },
   {
     "id": "uri",
@@ -29,7 +35,9 @@
     "state": "RI",
     "location": "Kingston / Providence",
     "url": "https://jobs.uri.edu/",
-    "watch": "Talent Development, advising, cultural and identity centers"
+    "watch": "Talent Development, advising, cultural and identity centers",
+    "coverage": "66-posting official inventory reviewed; a Business coordinator lead needs qualification review.",
+    "checked_on": "2026-12-26"
   },
   {
     "id": "ccri",
@@ -37,7 +45,9 @@
     "state": "RI",
     "location": "Providence / Lincoln / Warwick / Newport",
     "url": "https://jobs.ccri.edu/jobs",
-    "watch": "Success coaching, advising, TRIO and college access"
+    "watch": "Success coaching, advising, TRIO and college access",
+    "coverage": "25 official feed entries; pagination tail verified. The coach example is inactive.",
+    "checked_on": "2026-12-26"
   },
   {
     "id": "jwu",
@@ -45,7 +55,9 @@
     "state": "RI",
     "location": "Providence campus only",
     "url": "https://jobs.jwu.edu/",
-    "watch": "Academic advising, student support, success coaching"
+    "watch": "Academic advising, student support, success coaching",
+    "coverage": "74 inventory entries reviewed; Providence-campus opportunities only.",
+    "checked_on": "2026-12-26"
   },
   {
     "id": "bryant",
@@ -53,7 +65,9 @@
     "state": "RI",
     "location": "Smithfield",
     "url": "https://employment.bryant.edu/",
-    "watch": "Advising, academic coaching, intercultural student support"
+    "watch": "Advising, academic coaching, intercultural student support",
+    "coverage": "All 9 staff listings reviewed; athlete-advising lead needs a skills check.",
+    "checked_on": "2026-12-26"
   },
   {
     "id": "rwu",
@@ -61,7 +75,9 @@
     "state": "RI",
     "location": "Bristol / Providence",
     "url": "https://rwu.interviewexchange.com/",
-    "watch": "Intercultural Center, Queer & Trans resource center, student support"
+    "watch": "Intercultural Center, Queer & Trans resource center, student support",
+    "coverage": "89 entries in the all-category official feed; some full-posting/status checks remain limited.",
+    "checked_on": "2026-12-26"
   },
   {
     "id": "risd",
@@ -69,7 +85,9 @@
     "state": "RI",
     "location": "Providence",
     "url": "https://risd.wd5.myworkdayjobs.com/RISD",
-    "watch": "Non-clinical student support, career advising, belonging"
+    "watch": "Non-clinical student support, career advising, belonging",
+    "coverage": "Official-domain and job-board searches; Workday inventory remains incomplete.",
+    "checked_on": "2026-12-26"
   },
   {
     "id": "neit",
@@ -78,7 +96,9 @@
     "location": "East Greenwich / Warwick",
     "url": "https://www.higheredjobs.com/institution/search.cfm?University=New%20England%20Institute%20of%20Technology",
     "watch": "Student advising and support. Discovery board; verify each opportunity with the employer.",
-    "link_label": "College listings on HigherEdJobs"
+    "link_label": "College listings on HigherEdJobs",
+    "coverage": "Secondary job-board and official-domain searches; no complete staff inventory verified.",
+    "checked_on": "2026-12-26"
   },
   {
     "id": "salve",
@@ -86,7 +106,9 @@
     "state": "RI",
     "location": "Newport · check commute",
     "url": "https://salve.interviewexchange.com/",
-    "watch": "Academic success, advising, non-clinical student services"
+    "watch": "Academic success, advising, non-clinical student services",
+    "coverage": "35 entries in the all-category official feed; summaries do not verify full requirements.",
+    "checked_on": "2026-12-26"
   },
   {
     "id": "umassd",
@@ -94,7 +116,9 @@
     "state": "MA",
     "location": "Dartmouth · check commute",
     "url": "https://careers.umassd.edu/",
-    "watch": "College Now, TRIO / Upward Bound, advising, Frederick Douglass Unity House"
+    "watch": "College Now, TRIO / Upward Bound, advising, Frederick Douglass Unity House",
+    "coverage": "83 inventory entries reviewed; some individual posting details remain limited.",
+    "checked_on": "2026-12-26"
   },
   {
     "id": "bristol",
@@ -102,7 +126,9 @@
     "state": "MA",
     "location": "Fall River / Attleboro; check each campus",
     "url": "https://bristolcc.interviewexchange.com/static/clients/460BCM1/index.jsp",
-    "watch": "Advising & Success, TRIO, college access, student-program coordination"
+    "watch": "Advising & Success, TRIO, college access, student-program coordination",
+    "coverage": "70 entries in the all-category official feed; complete employer details remain limited.",
+    "checked_on": "2026-12-26"
   },
   {
     "id": "bridgewater",
@@ -110,7 +136,9 @@
     "state": "MA",
     "location": "Bridgewater · check commute",
     "url": "https://jobs.bridgew.edu/",
-    "watch": "Student navigation, success and equity, advising, inclusion centers"
+    "watch": "Student navigation, success and equity, advising, inclusion centers",
+    "coverage": "85 inventory entries reviewed; no qualifying current card established.",
+    "checked_on": "2026-12-26"
   },
   {
     "id": "wheaton",
@@ -118,7 +146,9 @@
     "state": "MA",
     "location": "Norton, Massachusetts",
     "url": "https://jobs.wheatoncollege.edu/",
-    "watch": "Advising, career coaching, Marshall Center; exclude required teaching"
+    "watch": "Advising, career coaching, Marshall Center; exclude required teaching",
+    "coverage": "29 inventory entries reviewed; required teaching and senior roles excluded.",
+    "checked_on": "2026-12-26"
   },
   {
     "id": "stonehill",
@@ -126,6 +156,8 @@
     "state": "MA",
     "location": "Easton",
     "url": "https://www.schooljobs.com/careers/stonehill",
-    "watch": "Entry-level advising, student success, intercultural programs"
+    "watch": "Entry-level advising, student success, intercultural programs",
+    "coverage": "18 entries in the complete returned official feed; full requirements available.",
+    "checked_on": "2026-12-26"
   }
 ]

@@ -3,169 +3,354 @@
   "updated_on": "2026-12-26",
   "last_full_sweep": "2026-12-26",
   "schedule_label": "Weekly refresh: Saturdays at 9:00 a.m. Eastern",
-  "coverage_note": "The December 26 review attempted all 16 schools. Seven main vacancy inventories were enumerated. Follow-up checks recovered official RSS feeds for six more schools: CCRI, Providence College, Stonehill, Roger Williams, Bristol Community College and Salve Regina. Full descriptions were available in the first three feeds; the other three contain summaries. Brown, RISD and New England Tech still have inventory-access limits and are checked through secondary searches. Feed coverage is not full qualification or application verification. No new fully verified match was established; six historical possibilities are retained. Limited access does not mean suitable jobs are absent.",
+  "rebuilt_on": "2026-12-26",
+  "coverage_note": "A fresh starting list: seven current leads with specific status or eligibility questions, plus two clearly marked past examples. All 16 schools were reviewed using official inventories, employer feeds and job-board sources. Brown, RISD and New England Tech still have incomplete inventory coverage. A lead is not a verified open match; full postings remain the authority.",
   "jobs": [
     {
+      "checked_on": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "fit": "review",
       "id": "rwu-intercultural-38036710",
       "school": "rwu",
       "title": "Assistant Director, Intercultural Student Success & Engagement",
-      "location": "Bristol",
+      "location": "Bristol, RI",
       "category": "Cultural-center support",
-      "employment": "Historical full-time posting",
-      "minimums": "Bachelor’s plus 2–3 years in coaching, mentoring, student support, education or program development; communication and Microsoft Office experience.",
-      "why": "The posting explicitly accepts education experience and welcomes career changers. Coaching and mentoring are central duties.",
-      "caveat": "A promising education/experience profile, not an assurance that every skill is met. The work includes events and workshops, not an identified course assignment.",
-      "status_note": "The Chronicle advertisement has expired. The employer portal blocked verification, so the employer’s hiring status remains unknown.",
-      "status": "archive",
-      "fit": "review",
+      "employment": "Full-time regular",
+      "minimums": "Bachelor’s plus 2–3 years in coaching, mentoring, student support, education or program development. Strong written/oral communication and Word, PowerPoint and Excel experience. Related master’s, program facilitation, student supervision and multilingual ability/experience are preferred, not mandatory.",
+      "why": "Education experience is explicitly accepted, and career changers are welcomed. Work centers on coaching, mentoring, student organizations, intercultural programs and resource navigation.",
+      "caveat": "A strong education/experience fit on paper, not a guaranteed offer or verified current opening. Demonstrate coaching and communication/Office skills. Includes workshops and some evenings/weekends, not an identified course-teaching assignment.",
+      "status_note": "Employer requisition 204744 remains in the current official feed. A complete syndicated copy identifies that exact requisition; the older Chronicle ad expired. Current employer application acceptance is still unverified.",
+      "status": "check",
       "deadline": {
-        "kind": "past",
-        "text": "No current application deadline is confirmed."
+        "kind": "unconfirmed",
+        "text": "The exact-ID syndicated ad says open until filled, with rolling review beginning October 5, 2026. That is a review date, not a closing deadline; current employer acceptance is unconfirmed."
       },
-      "checked_on": "2026-12-26",
-      "first_seen": "2026-12-26",
+      "full_time_verified": true,
+      "no_required_classroom": true,
+      "mandatory_qualifications_reviewed": true,
+      "employer_open_verified": false,
       "sources": [
         {
-          "url": "https://jobs.chronicle.com/job/38036710/assistant-director-intercultural-student-success-and-engagement",
-          "label": "Expired Chronicle advertisement",
+          "url": "https://rwu.interviewexchange.com/jobofferdetails.jsp?JOBID=204744",
+          "label": "Employer requisition 204744",
+          "kind": "employer"
+        },
+        {
+          "url": "https://rwu.interviewexchange.com/jobsrss.jsp?COMPANYID=420",
+          "label": "Current official all-category feed",
+          "kind": "employer"
+        },
+        {
+          "url": "https://earnbetter.com/app/job/01M2X1EQFHZ3S3W6N2VEXJFAGE",
+          "label": "Full copy identifying requisition 204744",
+          "kind": "job-board"
+        },
+        {
+          "url": "https://careers.insidehighered.com/job/3549747/assistant-director-intercultural-student-success-and-engagement",
+          "label": "Complete syndicated duties and requirements",
           "kind": "job-board"
         }
-      ]
+      ],
+      "rank": 0
     },
     {
-      "id": "rwu-queer-trans-38036709",
-      "school": "rwu",
-      "title": "Assistant Director, Queer & Trans Student Success & Engagement",
-      "location": "Bristol",
-      "category": "Identity-center support",
-      "employment": "Historical full-time posting",
-      "minimums": "Bachelor’s plus 2–3 years in education or related support; also requires relevant program, event, workshop or training development/facilitation, communication and Microsoft Office skills.",
-      "why": "Student coaching and inclusive campus programming overlap with education and community-based support.",
-      "caveat": "Only pursue a similar posting if relevant inclusive-practice, student-support or social-justice programming experience can be documented. Interest in the mission is not a substitute for this requirement.",
-      "status_note": "The Chronicle advertisement has expired. The employer’s current hiring status could not be confirmed.",
-      "status": "archive",
-      "fit": "review",
-      "deadline": {
-        "kind": "past",
-        "text": "No current application deadline is confirmed."
-      },
       "checked_on": "2026-12-26",
       "first_seen": "2026-12-26",
+      "fit": "review",
+      "id": "bristol-success-207359",
+      "school": "bristol",
+      "title": "Special Programs Coordinator — SUCCESS",
+      "location": "Fall River, MA; occasional travel to other Bristol campuses",
+      "category": "Student success & support",
+      "employment": "Full-time, grant-funded; subject to annual state budget appropriations",
+      "minimums": "Bachelor’s in education, counseling, psychology, business administration, human services or related field; three years in education, advising, human services, business administration or case management. Equivalent education/training/experience considered. Requires communication, organization, student-data ability and Microsoft 365/online-tool experience; college experience, named campus systems and another language are preferred.",
+      "why": "Education experience is explicitly accepted. Duties include individual academic/career guidance, referrals, proactive support, workshops and SUCCESS program coordination.",
+      "caveat": "Confirm that the related-field/equivalency provision covers the degree and experience, and demonstrate student-data/tool skills. The job includes grant reporting, budgets and travel between Bristol campuses; the ad requires US work authorization without sponsorship.",
+      "status_note": "Full-time employer requisition 207359 is in the current official feed. Complete secondary copies supply duties and qualifications, but the employer detail/application remains blocked.",
+      "status": "check",
+      "deadline": {
+        "kind": "unconfirmed",
+        "text": "The secondary full ad says open until filled, with review beginning 10 calendar days after posting. No fixed closing date or current employer acceptance is verified."
+      },
+      "full_time_verified": true,
+      "no_required_classroom": true,
+      "mandatory_qualifications_reviewed": true,
+      "employer_open_verified": false,
       "sources": [
         {
-          "url": "https://jobs.chronicle.com/job/38036709/assistant-director-queer-and-trans-student-success-and-engagement",
-          "label": "Expired Chronicle advertisement",
+          "url": "https://bristolcc.interviewexchange.com/jobofferdetails.jsp?JOBID=207359",
+          "label": "Employer requisition 207359",
+          "kind": "employer"
+        },
+        {
+          "url": "https://bristolcc.interviewexchange.com/jobsrss.jsp?COMPANYID=460",
+          "label": "Current official all-category feed",
+          "kind": "employer"
+        },
+        {
+          "url": "https://www.talent.com/view?id=649676078425640013",
+          "label": "Complete syndicated duties and requirements",
           "kind": "job-board"
         }
-      ]
+      ],
+      "rank": 1
+    },
+    {
+      "id": "brown-student-affairs-anthropology-req212801",
+      "school": "brown",
+      "title": "Student Affairs Coordinator — Anthropology",
+      "location": "Providence",
+      "category": "Student-program administration",
+      "employment": "Regular full-time; 37.5 hours/week; hybrid",
+      "minimums": "Associate’s degree plus at least 3 years of related experience, or equivalent education/experience. Strong planning, prioritization, independent task management and oral/written communication; high proficiency in Microsoft Office, Google Suite and Zoom. Commencement-weekend and occasional evening work; background and education checks.",
+      "why": "Graduate and undergraduate program administration and student/faculty support. The minimums accept related experience or an education/experience combination rather than requiring prior higher-education employment.",
+      "caveat": "Explain how education work transfers to program administration and demonstrate the requested software and organizational skills. Workday, Banner, GSIM and database creation are helpful, not mandatory. This is administrative student support, not an advising caseload.",
+      "status_note": "Complete employer-authored copies agree on REQ212801 and a December 14 recruiting start. The employer detail page did not extract; current application acceptance and deadline remain unconfirmed.",
+      "deadline": {
+        "kind": "unconfirmed",
+        "text": "No closing date is stated in the complete mirrored ad; confirm current employer status."
+      },
+      "sources": [
+        {
+          "url": "https://brown.wd5.myworkdayjobs.com/en-US/staff-careers-brown/job/Giddings-House/Student-Affairs-Coordinator_REQ212801",
+          "label": "Brown posting — verification needed",
+          "kind": "employer"
+        },
+        {
+          "url": "https://jobs.chronicle.com/job/38081767/student-affairs-coordinator",
+          "label": "Complete Chronicle copy",
+          "kind": "job-board"
+        },
+        {
+          "url": "https://careers.insidehighered.com/job/3590433/student-affairs-coordinator",
+          "label": "Matching Inside Higher Ed copy",
+          "kind": "job-board"
+        }
+      ],
+      "full_time_verified": true,
+      "no_required_classroom": true,
+      "mandatory_qualifications_reviewed": true,
+      "employer_open_verified": false,
+      "status": "check",
+      "fit": "review",
+      "checked_on": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "rank": 2
+    },
+    {
+      "checked_on": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "fit": "review",
+      "id": "bristol-trio-205552",
+      "school": "bristol",
+      "title": "Special Programs Coordinator — TRIO Program",
+      "location": "Fall River, MA",
+      "category": "TRIO & student support",
+      "employment": "Full-time, grant-funded; subject to grant budget appropriations",
+      "minimums": "Recovered requirements: related bachelor’s plus three years in education, advising, human services, business administration or case management; equivalency considered. Communication, organization, student-data ability and Microsoft 365/online-tool experience required. Higher-ed experience, Banner/DegreeWorks/EAB/Maxient and another language are preferred.",
+      "why": "Education experience is explicitly accepted in the indexed requirements. TRIO duties support student persistence, resource navigation, academic/career goals and degree completion.",
+      "caveat": "Confirm the complete current duties and requirements, related-degree/equivalency eligibility and external application acceptance. No course-teaching duty was identified in retrieved sections. US work authorization without sponsorship and pre-employment checks appear in the copied application terms.",
+      "status_note": "Official requisition 205552 is currently listed as full-time in the Professional category, not Internal. Indexed copies identify this same requisition; the full employer ad and live application remain inaccessible.",
+      "status": "check",
+      "deadline": {
+        "kind": "unconfirmed",
+        "text": "Indexed exact-requisition text says open until filled, with review 10 calendar days after posting. A separate job-board expiry is not an employer deadline; current acceptance is unconfirmed."
+      },
+      "full_time_verified": true,
+      "no_required_classroom": false,
+      "mandatory_qualifications_reviewed": false,
+      "employer_open_verified": false,
+      "sources": [
+        {
+          "url": "https://bristolcc.interviewexchange.com/jobofferdetails.jsp?JOBID=205552",
+          "label": "Employer requisition 205552",
+          "kind": "employer"
+        },
+        {
+          "url": "https://bristolcc.interviewexchange.com/jobsrss.jsp?COMPANYID=460",
+          "label": "Current official all-category feed",
+          "kind": "employer"
+        },
+        {
+          "url": "https://tallo.com/talent/job/business/program-manager/ma/fall-river/special-programs-coordinator-1781fc85",
+          "label": "Indexed exact-requisition metadata and application wording",
+          "kind": "job-board"
+        },
+        {
+          "url": "https://www.glassdoor.com/job-listing/special-programs-coordinator-trio-program-bristol-community-college-bristol-community-college-JV_IC1154779_KO0,67_KE68,93.htm?jl=1010287291719",
+          "label": "Indexed required and preferred qualifications",
+          "kind": "job-board"
+        }
+      ],
+      "rank": 3
+    },
+    {
+      "checked_on": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "fit": "review",
+      "id": "stonehill-accessibility-coordinator-5554124",
+      "school": "stonehill",
+      "title": "Accessibility Services Coordinator",
+      "location": "Easton / North Easton, MA",
+      "category": "Accessibility & student support",
+      "employment": "Full-time per the matched Chronicle advertisement",
+      "minimums": "Three-plus years administrative-assistant, office-management or equivalent experience; Microsoft Office/software learning, communication, organization and confidentiality. Requires inclusive support experience with disabled, neurodivergent, first-generation and historically underrepresented students. K–12, higher-ed or academic-support experience and named software are preferred; no degree/license minimum is listed.",
+      "why": "The role expressly prefers K–12 or academic-support experience. Work combines student-facing assistance, appointment/program support and coordination of accommodated exams.",
+      "caveat": "Employer acceptance of teaching as equivalent administrative experience must be established. Document the required student-population experience rather than assuming it. Testing-center operations and supervision/training of student proctors are central duties.",
+      "status_note": "Current official feed provides full duties and requirements and marks online applications enabled. The matched Chronicle ad confirms full-time work. Eligibility questions remain; no fixed closing date is displayed.",
+      "status": "check",
+      "deadline": {
+        "kind": "not-listed",
+        "text": "Official feed marks recruitment continuous and hides a fixed closing date. No fixed employer deadline is displayed; third-party expiry dates are not adopted."
+      },
+      "full_time_verified": true,
+      "no_required_classroom": true,
+      "mandatory_qualifications_reviewed": true,
+      "employer_open_verified": true,
+      "sources": [
+        {
+          "url": "https://www.schooljobs.com/careers/stonehill/jobs/5554124/accessibility-services-coordinator?pagetype=jobOpportunitiesJobs",
+          "label": "Employer requisition 5554124",
+          "kind": "employer"
+        },
+        {
+          "url": "https://www.schooljobs.com/SearchEngine/JobsFeed?agency=stonehill",
+          "label": "Official full requirements and application-enabled metadata",
+          "kind": "employer"
+        },
+        {
+          "url": "https://jobs.chronicle.com/job/38069066/accessibility-services-coordinator-",
+          "label": "Complete matched advertisement; full-time metadata",
+          "kind": "job-board"
+        }
+      ],
+      "rank": 4
+    },
+    {
+      "id": "bryant-student-athlete-advisor-4925",
+      "school": "bryant",
+      "title": "Student-Athlete Academic Advisor",
+      "location": "Smithfield, RI",
+      "category": "Academic advising",
+      "employment": "Full-time staff; Monday–Friday 8:30–4:30",
+      "minimums": "Required registration/degree-audit application ability and strong communication; related master's or study toward one and advising knowledge are the employer's ideal profile. No minimum college-advising years stated.",
+      "why": "Holistic advising, academic success plans and support coordination may build on education experience.",
+      "caveat": "Confirm advising knowledge and specialized registration/degree-audit ability. Named software products are desirable, not mandatory. Not a guaranteed eligibility match.",
+      "status_note": "Live full-time employer posting with Apply link, checked December 26, 2026; qualification review needed.",
+      "status": "check",
+      "fit": "review",
+      "deadline": {
+        "kind": "until-filled",
+        "text": "Open until filled; no fixed closing date listed."
+      },
+      "sources": [
+        {
+          "url": "https://employment.bryant.edu/postings/4925",
+          "label": "Full employer posting",
+          "kind": "employer"
+        }
+      ],
+      "checked_on": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "full_time_verified": true,
+      "no_required_classroom": true,
+      "mandatory_qualifications_reviewed": true,
+      "employer_open_verified": true,
+      "rank": 5
+    },
+    {
+      "id": "uri-business-coordinator-17427",
+      "school": "uri",
+      "title": "Coordinator, College of Business",
+      "location": "Kingston, RI · check commute",
+      "category": "Academic services & student support",
+      "employment": "FTE 1.00; full-time permanent, calendar year; not grant funded",
+      "minimums": "Master’s plus at least two years in Student Affairs or a related field, OR higher-education experience (which may include graduate-student time), OR bachelor’s plus five full-time years in Student Affairs or a related field. Requires data-analysis proficiency with Excel, Power BI and/or other analytical tools, strong communication and effective work with diverse students and families.",
+      "why": "Coordinates academic services, advising resources and degree-completion support without an assigned teaching role.",
+      "caveat": "Ask how the employer applies its experience alternatives to education work and graduate experience. Show concrete data-analysis examples; teaching or graduate enrollment alone does not guarantee eligibility.",
+      "status_note": "Full-time permanent employer posting is live with an Apply link; first-consideration date has passed but the search remains until filled.",
+      "status": "check",
+      "fit": "review",
+      "deadline": {
+        "kind": "priority",
+        "date": "2026-10-10",
+        "text": "Open until filled. First consideration was October 10, 2026; later applications may be reviewed depending on search progress and needs, without guaranteed full consideration."
+      },
+      "sources": [
+        {
+          "url": "https://jobs.uri.edu/postings/17427",
+          "label": "Full employer posting",
+          "kind": "employer"
+        },
+        {
+          "url": "https://jobs.uri.edu/postings/17083",
+          "label": "Quicklink embedded in the same SF02218 posting",
+          "kind": "employer"
+        }
+      ],
+      "checked_on": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "full_time_verified": true,
+      "no_required_classroom": true,
+      "mandatory_qualifications_reviewed": true,
+      "employer_open_verified": true,
+      "rank": 6
     },
     {
       "id": "ccri-success-coach-709806",
       "school": "ccri",
       "title": "Student Success Coach",
-      "location": "Campus varies by posting",
+      "location": "Lincoln, RI · historical Flanagan Campus posting",
       "category": "Coaching & retention",
-      "employment": "Past role to watch",
-      "minimums": "The earlier shortlist recorded a bachelor’s and customer-service experience. The expired page no longer displays minimums; verify a new posting in full.",
-      "why": "A useful role family for individual student support, outreach, navigation and persistence.",
-      "caveat": "This is a historical possibility, not a verified current match. Confirm full-time status and all minimums on any replacement posting.",
-      "status_note": "The employer explicitly says this position is no longer active.",
+      "employment": "Historical full-time calendar-year staff; unrestricted funding",
+      "minimums": "Historical minimums: bachelor's, relevant customer-service experience, communication/organization/problem-solving skills, and Office/internet/database proficiency; US work authorization without sponsorship required. Spanish was preferred, not required.",
+      "why": "A useful role family for holistic student coaching, outreach and navigation.",
+      "caveat": "Historical indexed requirements, not a currently available vacancy or guaranteed match. Review a replacement posting in full.",
+      "status_note": "Employer explicitly states this position is no longer active; rechecked December 26, 2026.",
       "status": "archive",
       "fit": "pathway",
       "deadline": {
         "kind": "past",
-        "text": "No current application deadline is confirmed."
+        "text": "Employer explicitly marks the posting inactive. Indexed original application close date was October 14, 2026."
       },
-      "checked_on": "2026-12-26",
-      "first_seen": "2026-12-26",
       "sources": [
         {
           "url": "https://jobs.ccri.edu/jobs/709806-student-success-coach",
-          "label": "Inactive employer posting",
+          "label": "Employer inactivity notice and indexed historical original",
           "kind": "employer"
         }
-      ]
-    },
-    {
-      "id": "ric-advisor-179463174",
-      "school": "ric",
-      "title": "Academic Advisor — first- and second-year students",
-      "location": "Providence",
-      "category": "Academic advising",
-      "employment": "Past role to watch",
-      "minimums": "The earlier shortlist recorded a bachelor’s plus student-facing experience, with a master’s preferred. Those exact minimums could not be reverified.",
-      "why": "First-year transition and individualized support may build on education experience when the posting accepts it.",
-      "caveat": "Do not assume school teaching satisfies a new posting’s college-advising requirement. Evaluate the actual minimums when the role reappears.",
-      "status_note": "Historical example; the old ad is not readable and the current employer advisor search returned no results.",
-      "status": "archive",
-      "fit": "pathway",
-      "deadline": {
-        "kind": "past",
-        "text": "No current application deadline is confirmed."
-      },
+      ],
       "checked_on": "2026-12-26",
       "first_seen": "2026-12-26",
+      "rank": 7
+    },
+    {
+      "checked_on": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "fit": "review",
+      "id": "rwu-queer-trans-38036709",
+      "school": "rwu",
+      "title": "Assistant Director, Queer & Trans Student Success & Engagement",
+      "location": "Bristol, RI",
+      "category": "Identity-center support",
+      "employment": "Historical full-time posting",
+      "minimums": "Bachelor’s plus 2–3 years in coaching, mentoring, student support, education or program development; communication and Microsoft Office skills. Also requires program/event/workshop/training experience related to gender/sexuality/allyship, student support, inclusive practice, social-justice education or queer/trans engagement.",
+      "why": "Education and broadly inclusive student-support programming can qualify; the ad does not require exclusively prior LGBTQ-center employment.",
+      "caveat": "Relevant programming experience must be demonstrated, not presumed. Related master’s, specialist initiative experience and student supervision are preferred. Historical role-family example only.",
+      "status_note": "The Chronicle advertisement was verified expired in the same-day review. No current employer requisition/application was established, and the role is absent from the current returned feed. That absence alone is not proof of employer closure.",
+      "status": "archive",
+      "deadline": {
+        "kind": "past",
+        "text": "Historical ad: open until filled, with rolling review beginning October 5, 2026. No current application deadline is confirmed."
+      },
       "sources": [
         {
-          "url": "https://www.higheredjobs.com/admin/details.cfm?JobCode=179463174",
-          "label": "Historical HigherEdJobs link",
+          "url": "https://jobs.chronicle.com/job/38036709/assistant-director-queer-and-trans-student-success-and-engagement",
+          "label": "Historical Chronicle advertisement",
           "kind": "job-board"
         }
-      ]
-    },
-    {
-      "id": "uri-talent-development-17101",
-      "school": "uri",
-      "title": "Coordinator, Talent Development",
-      "location": "Kingston",
-      "category": "Opportunity programs",
-      "employment": "Past role to watch",
-      "minimums": "Earlier summary: bachelor’s plus three years of program coordination, recruiting or advising, including school/community experience. Original minimums are no longer viewable.",
-      "why": "An office to watch for access, belonging, mentoring and support for students from underrepresented backgrounds.",
-      "caveat": "Three years of teaching does not automatically establish three years of advising or program coordination. Recheck the precise experience requirement.",
-      "status_note": "The employer says the original posting is not available.",
-      "status": "archive",
-      "fit": "pathway",
-      "deadline": {
-        "kind": "past",
-        "text": "No current application deadline is confirmed."
-      },
-      "checked_on": "2026-12-26",
-      "first_seen": "2026-12-26",
-      "sources": [
-        {
-          "url": "https://jobs.uri.edu/postings/17101",
-          "label": "Unavailable employer posting",
-          "kind": "employer"
-        }
-      ]
-    },
-    {
-      "id": "bridgewater-navigator-31262",
-      "school": "bridgewater",
-      "title": "Student Navigator — BSU Success Program",
-      "location": "Bridgewater",
-      "category": "Student success & navigation",
-      "employment": "Historical full-time, grant-funded role",
-      "minimums": "The former posting is unavailable; minimum qualifications must be checked on a new advertisement.",
-      "why": "Holistic support and personalized student-success plans make this a relevant role family to monitor.",
-      "caveat": "The old appointment’s June 2027 funding date was not an application deadline. No claim of current eligibility or current recruitment is made.",
-      "status_note": "The employer says the original posting is not available.",
-      "status": "archive",
-      "fit": "pathway",
-      "deadline": {
-        "kind": "past",
-        "text": "No current application deadline is confirmed."
-      },
-      "checked_on": "2026-12-26",
-      "first_seen": "2026-12-26",
-      "sources": [
-        {
-          "url": "https://jobs.bridgew.edu/postings/31262",
-          "label": "Unavailable employer posting",
-          "kind": "employer"
-        }
-      ]
+      ],
+      "rank": 8
     }
   ]
 }
