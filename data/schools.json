@@ -6,8 +6,8 @@
     "location": "Providence",
     "url": "https://brown.wd5.myworkdayjobs.com/staff-careers-brown",
     "watch": "College access, student support, cultural and identity centers",
-    "coverage": "Official-domain and job-board searches; Workday inventory remains incomplete.",
-    "checked_on": "2026-12-26"
+    "coverage": "Official-domain and job-board discovery attempted; Workday security check prevents complete inventory and application verification.",
+    "checked_on": "2027-01-02"
   },
   {
     "id": "ric",
@@ -16,8 +16,8 @@
     "location": "Providence",
     "url": "https://employment.ric.edu/",
     "watch": "Academic advising, Learning for Life, TRIO, Unity Center",
-    "coverage": "30 staff listings reviewed; historical advising roles retained on the watchlist.",
-    "checked_on": "2026-12-26"
+    "coverage": "55 entries in the complete official all-jobs feed reviewed; selected full ads checked. No new qualified match established.",
+    "checked_on": "2027-01-02"
   },
   {
     "id": "pc",
@@ -26,8 +26,8 @@
     "location": "Providence",
     "url": "https://www.schooljobs.com/careers/providencecollege",
     "watch": "Student success, educational equity, Center at Moore Hall",
-    "coverage": "39 entries in the complete returned official feed; full requirements available.",
-    "checked_on": "2026-12-26"
+    "coverage": "39 entries in complete official feed; main portal extraction limited; no suitable new lead verified.",
+    "checked_on": "2027-01-02"
   },
   {
     "id": "uri",
@@ -36,8 +36,8 @@
     "location": "Kingston / Providence",
     "url": "https://jobs.uri.edu/",
     "watch": "Talent Development, advising, cultural and identity centers",
-    "coverage": "66-posting official inventory reviewed; a Business coordinator lead needs qualification review.",
-    "checked_on": "2026-12-26"
+    "coverage": "66-posting inventory across three pages reconciled with official feed; Business coordinator remains a qualification-check lead.",
+    "checked_on": "2027-01-02"
   },
   {
     "id": "ccri",
@@ -46,8 +46,8 @@
     "location": "Providence / Lincoln / Warwick / Newport",
     "url": "https://jobs.ccri.edu/jobs",
     "watch": "Success coaching, advising, TRIO and college access",
-    "coverage": "25 official feed entries; pagination tail verified. The coach example is inactive.",
-    "checked_on": "2026-12-26"
+    "coverage": "21 official feed entries; offset-21 pagination tail verified empty. Main portal extraction is cookie-only; no new qualified full-time target established.",
+    "checked_on": "2027-01-02"
   },
   {
     "id": "jwu",
@@ -56,8 +56,8 @@
     "location": "Providence campus only",
     "url": "https://jobs.jwu.edu/",
     "watch": "Academic advising, student support, success coaching",
-    "coverage": "74 inventory entries reviewed; Providence-campus opportunities only.",
-    "checked_on": "2026-12-26"
+    "coverage": "74 inventory entries reviewed with empty next page; Providence only. Broader admissions-events role retained privately, not added to the support board.",
+    "checked_on": "2027-01-02"
   },
   {
     "id": "bryant",
@@ -66,8 +66,8 @@
     "location": "Smithfield",
     "url": "https://employment.bryant.edu/",
     "watch": "Advising, academic coaching, intercultural student support",
-    "coverage": "All 9 staff listings reviewed; athlete-advising lead needs a skills check.",
-    "checked_on": "2026-12-26"
+    "coverage": "25-posting inventory reconciled with official feed; athlete-advising lead retains specialist-skills caveat.",
+    "checked_on": "2027-01-02"
   },
   {
     "id": "rwu",
@@ -76,8 +76,8 @@
     "location": "Bristol / Providence",
     "url": "https://rwu.interviewexchange.com/",
     "watch": "Intercultural Center, Queer & Trans resource center, student support",
-    "coverage": "89 entries in the all-category official feed; some full-posting/status checks remain limited.",
-    "checked_on": "2026-12-26"
+    "coverage": "89 entries in the all-category official feed; employer detail/application access remains limited.",
+    "checked_on": "2027-01-02"
   },
   {
     "id": "risd",
@@ -86,8 +86,8 @@
     "location": "Providence",
     "url": "https://risd.wd5.myworkdayjobs.com/RISD",
     "watch": "Non-clinical student support, career advising, belonging",
-    "coverage": "Official-domain and job-board searches; Workday inventory remains incomplete.",
-    "checked_on": "2026-12-26"
+    "coverage": "Official HR confirms Workday; official and board discovery checked, but inventory and application verification remain limited.",
+    "checked_on": "2027-01-02"
   },
   {
     "id": "neit",
@@ -97,8 +97,8 @@
     "url": "https://www.higheredjobs.com/institution/search.cfm?University=New%20England%20Institute%20of%20Technology",
     "watch": "Student advising and support. Discovery board; verify each opportunity with the employer.",
     "link_label": "College listings on HigherEdJobs",
-    "coverage": "Secondary job-board and official-domain searches; no complete staff inventory verified.",
-    "checked_on": "2026-12-26"
+    "coverage": "Official-domain and independent-board discovery checked; no complete employer staff inventory or current application acceptance verified.",
+    "checked_on": "2027-01-02"
   },
   {
     "id": "salve",
@@ -107,8 +107,8 @@
     "location": "Newport · check commute",
     "url": "https://salve.interviewexchange.com/",
     "watch": "Academic success, advising, non-clinical student services",
-    "coverage": "35 entries in the all-category official feed; summaries do not verify full requirements.",
-    "checked_on": "2026-12-26"
+    "coverage": "35 entries in the all-category official feed; selected full syndicated ads reviewed; employer application status remains limited.",
+    "checked_on": "2027-01-02"
   },
   {
     "id": "umassd",
@@ -117,8 +117,8 @@
     "location": "Dartmouth · check commute",
     "url": "https://careers.umassd.edu/",
     "watch": "College Now, TRIO / Upward Bound, advising, Frederick Douglass Unity House",
-    "coverage": "83 inventory entries reviewed; some individual posting details remain limited.",
-    "checked_on": "2026-12-26"
+    "coverage": "80 entries in returned 100-item inventory reviewed; tail/detail extraction remains limited. No new qualified match established.",
+    "checked_on": "2027-01-02"
   },
   {
     "id": "bristol",
@@ -127,8 +127,8 @@
     "location": "Fall River / Attleboro; check each campus",
     "url": "https://bristolcc.interviewexchange.com/static/clients/460BCM1/index.jsp",
     "watch": "Advising & Success, TRIO, college access, student-program coordination",
-    "coverage": "70 entries in the all-category official feed; complete employer details remain limited.",
-    "checked_on": "2026-12-26"
+    "coverage": "66 entries in the all-category official feed; SUCCESS/TRIO secondary ads reviewed, employer application status unverified.",
+    "checked_on": "2027-01-02"
   },
   {
     "id": "bridgewater",
@@ -137,8 +137,8 @@
     "location": "Bridgewater · check commute",
     "url": "https://jobs.bridgew.edu/",
     "watch": "Student navigation, success and equity, advising, inclusion centers",
-    "coverage": "85 inventory entries reviewed; no qualifying current card established.",
-    "checked_on": "2026-12-26"
+    "coverage": "80 entries reviewed across three actual pages and reconciled to official feed; no qualifying current card established.",
+    "checked_on": "2027-01-02"
   },
   {
     "id": "wheaton",
@@ -147,8 +147,8 @@
     "location": "Norton, Massachusetts",
     "url": "https://jobs.wheatoncollege.edu/",
     "watch": "Advising, career coaching, Marshall Center; exclude required teaching",
-    "coverage": "29 inventory entries reviewed; required teaching and senior roles excluded.",
-    "checked_on": "2026-12-26"
+    "coverage": "29 inventory/feed entries reconciled; senior and teaching roles excluded. No qualifying current card established.",
+    "checked_on": "2027-01-02"
   },
   {
     "id": "stonehill",
@@ -157,7 +157,7 @@
     "location": "Easton",
     "url": "https://www.schooljobs.com/careers/stonehill",
     "watch": "Entry-level advising, student success, intercultural programs",
-    "coverage": "18 entries in the complete returned official feed; full requirements available.",
-    "checked_on": "2026-12-26"
+    "coverage": "18 entries in complete official feed; Coordinator eligibility and interactive application verification remain unresolved.",
+    "checked_on": "2027-01-02"
   }
 ]

@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-26",
-  "last_full_sweep": "2026-12-26",
+  "updated_on": "2027-01-02",
+  "last_full_sweep": "2027-01-02",
   "schedule_label": "Weekly refresh: Saturdays at 9:00 a.m. Eastern",
   "rebuilt_on": "2026-12-26",
-  "coverage_note": "A fresh starting list: seven current leads with specific status or eligibility questions, plus two clearly marked past examples. All 16 schools were reviewed using official inventories, employer feeds and job-board sources. Brown, RISD and New England Tech still have incomplete inventory coverage. A lead is not a verified open match; full postings remain the authority.",
+  "coverage_note": "All 16 schools were attempted January 2 using official inventories, employer feeds and secondary discovery. Seven provisional leads were rechecked; none is a verified open match. Twelve schools had complete returned inventories or feeds reviewed, without implying every live vacancy was verified. UMass Dartmouth pagination/details and Brown, RISD and New England Tech inventories remain limited; several employer application paths remain unverified. Two past examples are preserved.",
   "jobs": [
     {
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "first_seen": "2026-12-26",
       "fit": "review",
       "id": "rwu-intercultural-38036710",
@@ -19,7 +19,7 @@
       "minimums": "Bachelor’s plus 2–3 years in coaching, mentoring, student support, education or program development. Strong written/oral communication and Word, PowerPoint and Excel experience. Related master’s, program facilitation, student supervision and multilingual ability/experience are preferred, not mandatory.",
       "why": "Education experience is explicitly accepted, and career changers are welcomed. Work centers on coaching, mentoring, student organizations, intercultural programs and resource navigation.",
       "caveat": "A strong education/experience fit on paper, not a guaranteed offer or verified current opening. Demonstrate coaching and communication/Office skills. Includes workshops and some evenings/weekends, not an identified course-teaching assignment.",
-      "status_note": "Employer requisition 204744 remains in the current official feed. A complete syndicated copy identifies that exact requisition; the older Chronicle ad expired. Current employer application acceptance is still unverified.",
+      "status_note": "Employer requisition 204744 remains in the January 2 official all-category feed. A complete exact-requisition syndicated copy was rechecked; employer detail access is blocked and current application acceptance remains unverified.",
       "status": "check",
       "deadline": {
         "kind": "unconfirmed",
@@ -54,7 +54,7 @@
       "rank": 0
     },
     {
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "first_seen": "2026-12-26",
       "fit": "review",
       "id": "bristol-success-207359",
@@ -66,7 +66,7 @@
       "minimums": "Bachelor’s in education, counseling, psychology, business administration, human services or related field; three years in education, advising, human services, business administration or case management. Equivalent education/training/experience considered. Requires communication, organization, student-data ability and Microsoft 365/online-tool experience; college experience, named campus systems and another language are preferred.",
       "why": "Education experience is explicitly accepted. Duties include individual academic/career guidance, referrals, proactive support, workshops and SUCCESS program coordination.",
       "caveat": "Confirm that the related-field/equivalency provision covers the degree and experience, and demonstrate student-data/tool skills. The job includes grant reporting, budgets and travel between Bristol campuses; the ad requires US work authorization without sponsorship.",
-      "status_note": "Full-time employer requisition 207359 is in the current official feed. Complete secondary copies supply duties and qualifications, but the employer detail/application remains blocked.",
+      "status_note": "Full-time requisition 207359 remains in the January 2 official feed. Complete secondary duties and qualifications were rechecked; the employer detail/application remains blocked.",
       "status": "check",
       "deadline": {
         "kind": "unconfirmed",
@@ -104,8 +104,8 @@
       "employment": "Regular full-time; 37.5 hours/week; hybrid",
       "minimums": "Associate’s degree plus at least 3 years of related experience, or equivalent education/experience. Strong planning, prioritization, independent task management and oral/written communication; high proficiency in Microsoft Office, Google Suite and Zoom. Commencement-weekend and occasional evening work; background and education checks.",
       "why": "Graduate and undergraduate program administration and student/faculty support. The minimums accept related experience or an education/experience combination rather than requiring prior higher-education employment.",
-      "caveat": "Explain how education work transfers to program administration and demonstrate the requested software and organizational skills. Workday, Banner, GSIM and database creation are helpful, not mandatory. This is administrative student support, not an advising caseload.",
-      "status_note": "Complete employer-authored copies agree on REQ212801 and a December 14 recruiting start. The employer detail page did not extract; current application acceptance and deadline remain unconfirmed.",
+      "caveat": "Explain how education work transfers to program administration and demonstrate the requested software and organizational skills. Workday, Banner, GSIM and database creation are helpful, not mandatory. This is administrative student support, not an advising caseload. The ad states this position is not eligible for visa sponsorship.",
+      "status_note": "Matching complete employer-authored copies of REQ212801 were rechecked January 2, 2027. Brown's Workday detail returned a security check; current employer application acceptance and closing date remain unconfirmed.",
       "deadline": {
         "kind": "unconfirmed",
         "text": "No closing date is stated in the complete mirrored ad; confirm current employer status."
@@ -133,12 +133,12 @@
       "employer_open_verified": false,
       "status": "check",
       "fit": "review",
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "first_seen": "2026-12-26",
       "rank": 2
     },
     {
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "first_seen": "2026-12-26",
       "fit": "review",
       "id": "bristol-trio-205552",
@@ -148,9 +148,9 @@
       "category": "TRIO & student support",
       "employment": "Full-time, grant-funded; subject to grant budget appropriations",
       "minimums": "Recovered requirements: related bachelor’s plus three years in education, advising, human services, business administration or case management; equivalency considered. Communication, organization, student-data ability and Microsoft 365/online-tool experience required. Higher-ed experience, Banner/DegreeWorks/EAB/Maxient and another language are preferred.",
-      "why": "Education experience is explicitly accepted in the indexed requirements. TRIO duties support student persistence, resource navigation, academic/career goals and degree completion.",
+      "why": "Education experience is explicitly accepted in a complete matching secondary copy, corroborated by indexed exact-requisition text. TRIO duties support student persistence, resource navigation, academic/career goals and degree completion.",
       "caveat": "Confirm the complete current duties and requirements, related-degree/equivalency eligibility and external application acceptance. No course-teaching duty was identified in retrieved sections. US work authorization without sponsorship and pre-employment checks appear in the copied application terms.",
-      "status_note": "Official requisition 205552 is currently listed as full-time in the Professional category, not Internal. Indexed copies identify this same requisition; the full employer ad and live application remain inaccessible.",
+      "status_note": "Requisition 205552 remains in the January 2 full-time Professional feed. A complete matching secondary ad was recovered, with indexed exact-requisition corroboration; the full employer ad and external application acceptance remain unverified.",
       "status": "check",
       "deadline": {
         "kind": "unconfirmed",
@@ -180,12 +180,17 @@
           "url": "https://www.glassdoor.com/job-listing/special-programs-coordinator-trio-program-bristol-community-college-bristol-community-college-JV_IC1154779_KO0,67_KE68,93.htm?jl=1010287291719",
           "label": "Indexed required and preferred qualifications",
           "kind": "job-board"
+        },
+        {
+          "url": "https://www.drjobpro.com/usa/jobs/special-programs-coordinator-trio-program-fall-river-bristol-community-college-MV1XIFFO6XW6FOA",
+          "label": "Complete matching secondary copy; exact requisition corroborated separately",
+          "kind": "job-board"
         }
       ],
       "rank": 3
     },
     {
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "first_seen": "2026-12-26",
       "fit": "review",
       "id": "stonehill-accessibility-coordinator-5554124",
@@ -197,7 +202,7 @@
       "minimums": "Three-plus years administrative-assistant, office-management or equivalent experience; Microsoft Office/software learning, communication, organization and confidentiality. Requires inclusive support experience with disabled, neurodivergent, first-generation and historically underrepresented students. K–12, higher-ed or academic-support experience and named software are preferred; no degree/license minimum is listed.",
       "why": "The role expressly prefers K–12 or academic-support experience. Work combines student-facing assistance, appointment/program support and coordination of accommodated exams.",
       "caveat": "Employer acceptance of teaching as equivalent administrative experience must be established. Document the required student-population experience rather than assuming it. Testing-center operations and supervision/training of student proctors are central duties.",
-      "status_note": "Current official feed provides full duties and requirements and marks online applications enabled. The matched Chronicle ad confirms full-time work. Eligibility questions remain; no fixed closing date is displayed.",
+      "status_note": "Current official feed supplies full duties and requirements and marks online applications enabled. The employer detail page did not expose its job/application interface in this check; eligibility questions remain. Full-time classification retains the prior matched-ad evidence.",
       "status": "check",
       "deadline": {
         "kind": "not-listed",
@@ -206,7 +211,7 @@
       "full_time_verified": true,
       "no_required_classroom": true,
       "mandatory_qualifications_reviewed": true,
-      "employer_open_verified": true,
+      "employer_open_verified": false,
       "sources": [
         {
           "url": "https://www.schooljobs.com/careers/stonehill/jobs/5554124/accessibility-services-coordinator?pagetype=jobOpportunitiesJobs",
@@ -236,7 +241,7 @@
       "minimums": "Required registration/degree-audit application ability and strong communication; related master's or study toward one and advising knowledge are the employer's ideal profile. No minimum college-advising years stated.",
       "why": "Holistic advising, academic success plans and support coordination may build on education experience.",
       "caveat": "Confirm advising knowledge and specialized registration/degree-audit ability. Named software products are desirable, not mandatory. Not a guaranteed eligibility match.",
-      "status_note": "Live full-time employer posting with Apply link, checked December 26, 2026; qualification review needed.",
+      "status_note": "Full-time employer posting remains listed with an Apply link reaching login, checked January 2, 2027; specialized qualification review is still needed. No application was submitted.",
       "status": "check",
       "fit": "review",
       "deadline": {
@@ -250,7 +255,7 @@
           "kind": "employer"
         }
       ],
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "first_seen": "2026-12-26",
       "full_time_verified": true,
       "no_required_classroom": true,
@@ -268,7 +273,7 @@
       "minimums": "Master’s plus at least two years in Student Affairs or a related field, OR higher-education experience (which may include graduate-student time), OR bachelor’s plus five full-time years in Student Affairs or a related field. Requires data-analysis proficiency with Excel, Power BI and/or other analytical tools, strong communication and effective work with diverse students and families.",
       "why": "Coordinates academic services, advising resources and degree-completion support without an assigned teaching role.",
       "caveat": "Ask how the employer applies its experience alternatives to education work and graduate experience. Show concrete data-analysis examples; teaching or graduate enrollment alone does not guarantee eligibility.",
-      "status_note": "Full-time permanent employer posting is live with an Apply link; first-consideration date has passed but the search remains until filled.",
+      "status_note": "Full-time permanent employer posting remains listed with an Apply link reaching login, checked January 2, 2027; first consideration has passed and the search states open until filled. No application was submitted.",
       "status": "check",
       "fit": "review",
       "deadline": {
@@ -288,7 +293,7 @@
           "kind": "employer"
         }
       ],
-      "checked_on": "2026-12-26",
+      "checked_on": "2027-01-02",
       "first_seen": "2026-12-26",
       "full_time_verified": true,
       "no_required_classroom": true,
